@@ -1,0 +1,16 @@
+class Person {
+    String name;
+    int age;
+
+    Person(String n, int a) {
+        name = n; age = a;
+    }
+}
+
+List<Person> people = Arrays.asList(
+    new Person("Ivan", 30),
+    new Person("Oleh", 20),
+    new Person("Anna", 25)
+);
+
+people.sort(Comparator.comparingInt(p -> p.age));
